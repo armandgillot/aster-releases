@@ -6,7 +6,7 @@ Lecteur IPTV indépendant pour Android et Fire TV, en sept langues : français, 
 
 [Site officiel Aster](https://aster-player.com)
 
-Version actuelle : **0.9.7** — [Télécharger l’APK](https://github.com/armandgillot/aster-releases/releases/download/v0.9.7/aster-0.9.7.apk).
+Version actuelle : **0.9.8** — [Télécharger l’APK](https://github.com/armandgillot/aster-releases/releases/download/v0.9.8/aster-0.9.8.apk).
 
 - Sept langues et choix du pays du catalogue dans Paramètres › Langue et pays : résumés, tendances, plateformes, classifications et chaînes mises en avant suivent ce choix. Interface de droite à gauche en arabe. Rien ne change pour les installations en français.
 
